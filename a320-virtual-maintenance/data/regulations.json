@@ -1,0 +1,220 @@
+{
+  "regulations": {
+    "faa": {
+      "authority": "FAA",
+      "full_name": "Federal Aviation Administration",
+      "country": "United States",
+      "icon": "🇺🇸",
+      "categories": [
+        {
+          "id": "far_part_21",
+          "title": "14 CFR Part 21",
+          "subtitle": "Certification Procedures for Products and Articles",
+          "description": "Prescribes procedural requirements for the issue of type certificates, production certificates, airworthiness certificates, and related approvals.",
+          "key_sections": [
+            { "section": "21.181", "title": "Duration of Airworthiness Certificates", "summary": "Standard airworthiness certificates are effective as long as the aircraft meets its approved type design, is in a condition for safe operation, and maintenance is performed per Part 43." },
+            { "section": "21.183", "title": "Issue of Standard Airworthiness Certificates", "summary": "Requirements for issuance including conformity to type design and condition for safe operation." },
+            { "section": "21.197", "title": "Special Flight Permits", "summary": "Permits for aircraft that may not currently meet applicable airworthiness requirements but are safe for a specific flight." }
+          ],
+          "applicability": "All A320 aircraft operating under FAA jurisdiction",
+          "reference_url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-21"
+        },
+        {
+          "id": "far_part_25",
+          "title": "14 CFR Part 25",
+          "subtitle": "Airworthiness Standards: Transport Category Airplanes",
+          "description": "Contains airworthiness standards for the issuance of type certificates for transport category airplanes, including the A320 family.",
+          "key_sections": [
+            { "section": "25.571", "title": "Damage Tolerance and Fatigue Evaluation", "summary": "Requires evaluation of the strength, detail design, and fabrication to determine that catastrophic failure due to fatigue, corrosion, or accidental damage will be avoided." },
+            { "section": "25.1529", "title": "Instructions for Continued Airworthiness", "summary": "Requires the holder of a type certificate to prepare Instructions for Continued Airworthiness (ICA) in accordance with Appendix H." },
+            { "section": "25.1309", "title": "Equipment, Systems, and Installations", "summary": "Systems and equipment must be designed to ensure they perform their intended function under foreseeable operating conditions. Failure conditions must be assessed." },
+            { "section": "25.981", "title": "Fuel Tank Ignition Prevention", "summary": "Requires design and maintenance actions to minimize the development of flammable vapors in fuel tanks and prevent ignition sources." }
+          ],
+          "applicability": "A320 type certificate design standards",
+          "reference_url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-25"
+        },
+        {
+          "id": "far_part_43",
+          "title": "14 CFR Part 43",
+          "subtitle": "Maintenance, Preventive Maintenance, Rebuilding, and Alteration",
+          "description": "Prescribes rules governing maintenance, preventive maintenance, rebuilding, and alteration of aircraft, engines, propellers, and appliances.",
+          "key_sections": [
+            { "section": "43.3", "title": "Persons Authorized to Perform Maintenance", "summary": "Only holders of mechanic or repairman certificates may perform maintenance (with specific exceptions). Pilots may perform limited preventive maintenance on aircraft they own/operate." },
+            { "section": "43.7", "title": "Persons Authorized to Approve for Return to Service", "summary": "Identifies who may approve aircraft/components for return to service after maintenance, including IA holders and repair station personnel." },
+            { "section": "43.9", "title": "Content, Form, and Disposition of Maintenance Records", "summary": "Each person who maintains or alters an aircraft must make an entry in the maintenance record including description of work performed, date of completion, and signature/certificate number." },
+            { "section": "43.11", "title": "Content, Form, and Disposition of Inspection Records", "summary": "Records for inspections (annual, progressive, etc.) must include details of the inspection program, date, aircraft hours, and approval signature." },
+            { "section": "43.12", "title": "Maintenance Records: Falsification, Reproduction, or Alteration", "summary": "No person may make or cause to be made any fraudulent or intentionally false entry in any maintenance record. Violations can result in certificate action and civil penalties." },
+            { "section": "43.13", "title": "Performance Rules (General)", "summary": "Work must be done in accordance with approved/accepted methods, techniques, and practices, using proper tools and equipment." },
+            { "section": "Appendix A", "title": "Major Alterations, Major Repairs, and Preventive Maintenance", "summary": "Lists what constitutes major alterations, major repairs, and preventive maintenance for airframes, powerplants, propellers, and appliances." }
+          ],
+          "applicability": "All maintenance performed on A320 aircraft under FAA oversight",
+          "reference_url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-43"
+        },
+        {
+          "id": "far_part_91",
+          "title": "14 CFR Part 91",
+          "subtitle": "General Operating and Flight Rules",
+          "description": "General operating rules for aircraft within the United States, including maintenance and inspection requirements for all operators.",
+          "key_sections": [
+            { "section": "91.403", "title": "General Maintenance Requirements", "summary": "Owner/operator is primarily responsible for maintaining the aircraft in an airworthy condition, including compliance with ADs and inspection requirements." },
+            { "section": "91.405", "title": "Maintenance Required", "summary": "Each owner/operator must have the aircraft inspected per Part 91 Subpart E and ensure maintenance records comply with Part 43." },
+            { "section": "91.409", "title": "Inspections", "summary": "Defines annual and 100-hour inspection requirements. Aircraft must not be operated unless inspected within the preceding 12 calendar months (annual) or 100 hours (if for hire)." },
+            { "section": "91.417", "title": "Maintenance Records", "summary": "Owner/operator must keep maintenance records including total time in service, current status of ADs and life-limited parts, time since last inspection, and current major alteration/repair records." },
+            { "section": "91.419", "title": "Transfer of Maintenance Records", "summary": "When aircraft is sold, the seller must transfer all maintenance records to the buyer." }
+          ],
+          "applicability": "General aviation operators of A320 (private operations)",
+          "reference_url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91"
+        },
+        {
+          "id": "far_part_121",
+          "title": "14 CFR Part 121",
+          "subtitle": "Operating Requirements: Domestic, Flag, and Supplemental Operations",
+          "description": "Comprehensive operating rules for scheduled air carriers and commercial operators, including detailed maintenance programs.",
+          "key_sections": [
+            { "section": "121.363", "title": "Responsibility for Airworthiness", "summary": "Certificate holder is primarily responsible for airworthiness of each aircraft it operates, including ensuring proper maintenance and compliance with the approved maintenance program." },
+            { "section": "121.367", "title": "Maintenance, Preventive Maintenance, and Alteration Programs", "summary": "Each certificate holder must have an FAA-approved maintenance program (CAMP) that includes methods, procedures, and standards for maintenance." },
+            { "section": "121.371", "title": "Required Inspection Personnel", "summary": "Certificate holder must designate required inspection items (RIIs) and ensure inspections are performed by authorized personnel not involved in the work being inspected." },
+            { "section": "121.373", "title": "Continuing Analysis and Surveillance", "summary": "Requires a Continuing Analysis and Surveillance System (CASS) to monitor the effectiveness of the maintenance program and correct deficiencies." },
+            { "section": "121.374", "title": "Continuous Airworthiness Maintenance Program (CAMP)", "summary": "Requires an FAA-approved CAMP based on MSG-3 analysis for transport category aircraft. Must include reliability programs and escalation/de-escalation of task intervals." },
+            { "section": "121.379", "title": "Authority to Perform and Approve Maintenance", "summary": "Only properly certificated persons at specified locations may perform and approve aircraft maintenance for return to service." },
+            { "section": "121.380a", "title": "Maintenance Recording Requirements", "summary": "Detailed requirements for record-keeping including maintenance, inspections, overhauls, and tracking of life-limited components." }
+          ],
+          "applicability": "Air carriers operating A320 aircraft (airlines)",
+          "reference_url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-121"
+        },
+        {
+          "id": "far_part_145",
+          "title": "14 CFR Part 145",
+          "subtitle": "Repair Stations",
+          "description": "Rules governing the certification and operation of repair stations that perform maintenance, preventive maintenance, and alterations.",
+          "key_sections": [
+            { "section": "145.201", "title": "Privileges and Limitations", "summary": "A certificated repair station may perform maintenance on any article for which it is rated, but only within the scope of its operations specifications." },
+            { "section": "145.205", "title": "Maintenance, Preventive Maintenance, and Alterations", "summary": "Must use methods, techniques, and practices acceptable to the FAA. Must follow manufacturer's maintenance data." },
+            { "section": "145.211", "title": "Quality Control System", "summary": "Must establish and maintain a quality control system acceptable to the FAA, including inspection procedures and buy-back processes." },
+            { "section": "145.217", "title": "Contract Maintenance", "summary": "Repair station may contract maintenance only to another Part 145 station or to persons authorized under Part 43." }
+          ],
+          "applicability": "MRO facilities performing A320 maintenance",
+          "reference_url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-H/part-145"
+        },
+        {
+          "id": "faa_ads",
+          "title": "Airworthiness Directives (ADs)",
+          "subtitle": "14 CFR Part 39 — Mandatory Safety Actions",
+          "description": "Legally enforceable rules issued by the FAA to correct unsafe conditions found in aircraft, engines, propellers, or appliances. Non-compliance renders an aircraft unairworthy.",
+          "key_sections": [
+            { "section": "39.1", "title": "Purpose", "summary": "ADs are issued when an unsafe condition exists in a product and that condition is likely to exist or develop in other products of the same type design." },
+            { "section": "39.7", "title": "What Is the Legal Effect?", "summary": "No person may operate a product to which an AD applies except in accordance with the requirements of that AD." },
+            { "section": "39.11", "title": "What Actions Do ADs Require?", "summary": "ADs may require inspections, modifications, part replacements, operating limitations, or any combination needed to address the unsafe condition." },
+            { "section": "Emergency AD", "title": "Emergency Airworthiness Directives", "summary": "Issued when an unsafe condition requires immediate action. Emergency ADs become effective immediately upon issuance." }
+          ],
+          "applicability": "All A320 family aircraft — must be tracked and complied with",
+          "reference_url": "https://www.faa.gov/regulations_policies/airworthiness_directives"
+        }
+      ]
+    },
+    "easa": {
+      "authority": "EASA",
+      "full_name": "European Union Aviation Safety Agency",
+      "country": "European Union",
+      "icon": "🇪🇺",
+      "categories": [
+        {
+          "id": "easa_part_21",
+          "title": "Part 21 (Commission Regulation EU No 748/2012)",
+          "subtitle": "Certification of Aircraft and Related Products",
+          "description": "Establishes procedures for certification of aircraft, engines, propellers, parts and appliances. Includes type certification, production organization approval, and airworthiness requirements.",
+          "key_sections": [
+            { "section": "21.A.31", "title": "Type Design", "summary": "The type design consists of drawings, specifications, and any other data needed to define the product's configuration and design features." },
+            { "section": "21.A.44", "title": "Obligations of the Holder", "summary": "TC holder must continue to comply with requirements, support continued airworthiness, and make ICA available." },
+            { "section": "21.A.61", "title": "Instructions for Continued Airworthiness", "summary": "Supplemental type certificate holders must also provide ICA for any modifications made." },
+            { "section": "21.A.174", "title": "Airworthiness Review Certificate (ARC)", "summary": "ARC ensures aircraft continues to meet its type design. Valid for 1 year. Can be extended twice by approved CAMO organizations." }
+          ],
+          "applicability": "All A320 family aircraft operating in EASA member states",
+          "reference_url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-initial-airworthiness"
+        },
+        {
+          "id": "easa_part_m",
+          "title": "Part-M (Commission Regulation EU No 1321/2014, Annex I)",
+          "subtitle": "Continuing Airworthiness Requirements",
+          "description": "Defines requirements for continuing airworthiness of aircraft, including maintenance standards, airworthiness management, and approved maintenance programs.",
+          "key_sections": [
+            { "section": "M.A.201", "title": "Responsibilities", "summary": "The owner is responsible for the continuing airworthiness of an aircraft. For commercial air transport, the operator must hold a Part-CAMO approval." },
+            { "section": "M.A.301", "title": "Continuing Airworthiness Tasks", "summary": "Defines the continuing airworthiness tasks: rectification of defects, compliance with ADs, modifications and repairs, maintenance program compliance, and component life tracking." },
+            { "section": "M.A.302", "title": "Aircraft Maintenance Programme (AMP)", "summary": "Aircraft must be maintained per an approved AMP. For CAT operations, the AMP must be approved by the competent authority. Must be based on MRB report or manufacturer's data." },
+            { "section": "M.A.303", "title": "Airworthiness Directives", "summary": "All applicable ADs must be carried out within the timescale required. Compliance must be recorded." },
+            { "section": "M.A.305", "title": "Aircraft Continuing Airworthiness Record System", "summary": "Records must include aircraft general logbook, engine logbook, and component logbooks with total time, cycles, calendar time, and compliance status." },
+            { "section": "M.A.401", "title": "Maintenance Data", "summary": "Maintenance must be carried out using applicable current maintenance data — the TC holder's maintenance manual, SBs, ADs, and STCs." },
+            { "section": "M.A.501", "title": "Installation of Components", "summary": "Components shall only be installed if in a satisfactory condition, with an EASA Form 1 (or equivalent authorized release certificate)." },
+            { "section": "M.A.801", "title": "Aircraft Certificate of Release to Service", "summary": "After maintenance, a CRS must be issued before flight. Only appropriately authorized persons may issue a CRS." },
+            { "section": "M.A.901", "title": "Aircraft Airworthiness Review", "summary": "To ensure continued validity of the airworthiness certificate, a review must be carried out periodically (ARC renewal)." }
+          ],
+          "applicability": "All A320 operators and maintenance organizations in EASA states",
+          "reference_url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-continuing-airworthiness"
+        },
+        {
+          "id": "easa_part_145",
+          "title": "Part-145 (Commission Regulation EU No 1321/2014, Annex II)",
+          "subtitle": "Approved Maintenance Organisation Requirements",
+          "description": "Requirements for organizations performing maintenance on aircraft, engines, and components. Ensures maintenance is carried out to approved standards.",
+          "key_sections": [
+            { "section": "145.A.25", "title": "Facility Requirements", "summary": "Facilities must be adequate for all planned work, with proper hangars, workshops, and environmental protection for aircraft and components." },
+            { "section": "145.A.30", "title": "Personnel Requirements", "summary": "Organization must employ adequate certifying staff and support staff. Certifying staff must meet Part-66 qualification requirements." },
+            { "section": "145.A.35", "title": "Certifying Staff and Support Staff", "summary": "Certifying staff must hold a Part-66 aircraft maintenance licence and have type rating for the aircraft they certify (e.g., A320 type rating)." },
+            { "section": "145.A.40", "title": "Equipment, Tools, and Material", "summary": "Must have available all necessary equipment, tools, and material to perform approved maintenance tasks. Calibration must be traceable." },
+            { "section": "145.A.42", "title": "Acceptance of Components", "summary": "Components to be fitted must be properly classified and accompanied by EASA Form 1, FAA 8130-3, or equivalent." },
+            { "section": "145.A.45", "title": "Maintenance Data", "summary": "Must hold and use applicable current maintenance data for each maintenance task. This includes AMM, CMM, SRM, and applicable ADs/SBs." },
+            { "section": "145.A.48", "title": "Performance of Maintenance", "summary": "All maintenance must be carried out in accordance with applicable maintenance data. Work must be recorded." },
+            { "section": "145.A.50", "title": "Certification of Maintenance", "summary": "A CRS must be issued upon completion. Must include details of maintenance performed and date with the certifying staff's signature and licence number." },
+            { "section": "145.A.55", "title": "Maintenance Records", "summary": "Organization must retain detailed records of all maintenance work. Records must be stored safely for at least 3 years." },
+            { "section": "145.A.65", "title": "Safety and Quality Policy", "summary": "Must establish a safety and quality policy, including an internal occurrence-reporting system and means to detect and correct non-compliance." }
+          ],
+          "applicability": "MRO organizations performing A320 maintenance in EASA states",
+          "reference_url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-maintenance-organisations"
+        },
+        {
+          "id": "easa_part_66",
+          "title": "Part-66 (Commission Regulation EU No 1321/2014, Annex III)",
+          "subtitle": "Certifying Staff — Licensing Requirements",
+          "description": "Requirements for aircraft maintenance personnel licensing. Defines categories of licences and type training requirements for certifying staff.",
+          "key_sections": [
+            { "section": "66.A.1", "title": "Scope", "summary": "Establishes requirements for the issuance of aircraft maintenance licences (AML) and conditions for their validity and use." },
+            { "section": "66.A.20", "title": "Privileges", "summary": "Category A: limited line maintenance. Category B1: mechanical/structural line and base maintenance. Category B2: avionic systems. Category C: base maintenance CRS." },
+            { "section": "66.A.30", "title": "Basic Knowledge Requirements", "summary": "Defines the theoretical knowledge modules required for each licence category (Modules 1-17), including aerodynamics, materials, electronics, and human factors." },
+            { "section": "66.A.45", "title": "Type Rating Endorsement", "summary": "Certifying staff for A320 must complete approved type training. A320 type rating requires both theoretical and practical training on the specific aircraft type." },
+            { "section": "66.A.70", "title": "Continuing Validity", "summary": "AML remains valid subject to not being suspended/revoked and the holder maintaining currency (at least 6 months of relevant maintenance experience in any 2-year period)." }
+          ],
+          "applicability": "All maintenance personnel working on A320 aircraft in EASA states",
+          "reference_url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-certifying-staff"
+        },
+        {
+          "id": "easa_part_camo",
+          "title": "Part-CAMO (Commission Regulation EU No 1321/2014, Annex Vc)",
+          "subtitle": "Continuing Airworthiness Management Organisation",
+          "description": "Requirements for organizations managing the continuing airworthiness of aircraft. Mandatory for commercial air transport operators.",
+          "key_sections": [
+            { "section": "CAMO.A.200", "title": "Management System", "summary": "CAMO must establish a management system including safety policy, compliance monitoring, safety risk management, and occurrence reporting." },
+            { "section": "CAMO.A.300", "title": "Continuing Airworthiness Management", "summary": "CAMO must ensure aircraft are maintained in accordance with the approved AMP, ADs are complied with, modifications are properly embodied, and all defects are rectified." },
+            { "section": "CAMO.A.305", "title": "Aircraft Maintenance Programme", "summary": "CAMO must develop and control the AMP, ensuring it is based on manufacturer's recommendations, operational experience, and applicable regulatory requirements." },
+            { "section": "CAMO.A.315", "title": "Continuing Airworthiness Records", "summary": "CAMO must ensure a comprehensive record system is maintained for each managed aircraft, including all continuing airworthiness records." }
+          ],
+          "applicability": "Airlines and CAMO organizations managing A320 fleet airworthiness",
+          "reference_url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-camo"
+        },
+        {
+          "id": "easa_ads",
+          "title": "EASA Airworthiness Directives",
+          "subtitle": "Mandatory Continuing Airworthiness Actions",
+          "description": "EASA ADs are legally binding requirements issued to address unsafe conditions. As the A320 is designed by Airbus (EASA TC holder), EASA is the primary AD-issuing authority for the type.",
+          "key_sections": [
+            { "section": "AD Issuance", "title": "AD Process", "summary": "EASA issues ADs when an unsafe condition is identified. A320 ADs are issued by EASA as the State of Design. Other authorities (FAA, DGCA) may adopt or issue parallel ADs." },
+            { "section": "Emergency AD", "title": "Emergency Airworthiness Directives", "summary": "Emergency ADs require immediate action and become effective upon publication. May require grounding aircraft until compliance is achieved." },
+            { "section": "Compliance", "title": "Compliance Requirements", "summary": "Operators must comply within the stated compliance time. Non-compliance renders the aircraft unairworthy. Extensions require authority approval." },
+            { "section": "AD Tracking", "title": "AD Status Tracking", "summary": "Operators/CAMOs must maintain current AD status for each aircraft, tracking compliance dates, recurring requirements, and terminating actions." }
+          ],
+          "applicability": "All A320 family aircraft worldwide (as State of Design ADs)",
+          "reference_url": "https://ad.easa.europa.eu/"
+        }
+      ]
+    }
+  }
+}

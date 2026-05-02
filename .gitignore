@@ -1,0 +1,9 @@
+node_modules/
+backend/node_modules/
+a320-virtual-maintenance/node_modules/
+a320-virtual-maintenance/backend/node_modules/
+*.zip
+*.docx
+~$*.docx
+extracted_docx/
+__pycache__/
